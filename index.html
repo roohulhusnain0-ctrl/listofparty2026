@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Order & Items List</title>
+    <!-- Google Font: Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Link to CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main-wrapper">
+        <div class="card">
+            <!-- Header Section -->
+            <header class="card-header">
+                <div class="title-area">
+                    <h1>🍽️ Food Items & Order List</h1>
+                    <p>Complete details of dishes, flavors, prices, and quantities</p>
+                </div>
+                <div class="controls">
+                    <input type="text" id="searchInput" placeholder="🔍 Search dish or flavor..." onkeyup="filterTable()">
+                    <button id="highlightBtn" onclick="toggleHighlight()">✨ Highlight Expensive Items</button>
+                </div>
+            </header>
+
+            <!-- Table Section -->
+            <div class="table-responsive">
+                <table id="orderTable">
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Dish</th>
+                            <th>Flavor</th>
+                            <th>Price</th>
+                            <th>Quantity</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tableBody">
+                        <!-- Data will be loaded dynamically via JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Footer Section -->
+            <footer class="card-footer">
+                <div class="badge" id="itemCount">Total Items: 0</div>
+                <div class="note">Note: All prices are listed in Pakistani Rupees (PKR)</div>
+            </footer>
+        </div>
+    </div>
+
+    <!-- Link to JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>
